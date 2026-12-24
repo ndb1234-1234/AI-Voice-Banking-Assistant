@@ -1,0 +1,80 @@
+{
+  "dataset_name": "ai_voice_banking_multilingual_intents",
+  "version": "1.0.0",
+  "supported_intents": [
+    "CHECK_BALANCE",
+    "VIEW_ACCOUNTS",
+    "TRANSACTION_HISTORY",
+    "TRANSFER_MONEY",
+    "DEPOSIT_MONEY",
+    "WITHDRAW_MONEY",
+    "ACCOUNT_INFORMATION",
+    "GREETING",
+    "HELP",
+    "UNKNOWN"
+  ],
+  "supported_languages": ["en", "hi", "te"],
+  "samples": [
+    {"text": "What is my account balance?", "language": "en", "intent": "CHECK_BALANCE"},
+    {"text": "Check my balance", "language": "en", "intent": "CHECK_BALANCE"},
+    {"text": "How much money do I have in my savings account?", "language": "en", "intent": "CHECK_BALANCE"},
+    {"text": "Show my current balance", "language": "en", "intent": "CHECK_BALANCE"},
+    {"text": "मेरा बैलेंस क्या है?", "language": "hi", "intent": "CHECK_BALANCE"},
+    {"text": "मेरे खाते में कितने पैसे हैं?", "language": "hi", "intent": "CHECK_BALANCE"},
+    {"text": "बैलेंस चेक करो", "language": "hi", "intent": "CHECK_BALANCE"},
+    {"text": "నా ఖాతా బ్యాలెన్స్ ఎంత?", "language": "te", "intent": "CHECK_BALANCE"},
+    {"text": "నా అకౌంట్ లో ఎంత డబ్బు ఉంది?", "language": "te", "intent": "CHECK_BALANCE"},
+    {"text": "బ్యాలెన్స్ చూపించు", "language": "te", "intent": "CHECK_BALANCE"},
+
+    {"text": "Show all my bank accounts", "language": "en", "intent": "VIEW_ACCOUNTS"},
+    {"text": "List my accounts", "language": "en", "intent": "VIEW_ACCOUNTS"},
+    {"text": "What accounts do I have?", "language": "en", "intent": "VIEW_ACCOUNTS"},
+    {"text": "मेरे सभी बैंक खाते दिखाएं", "language": "hi", "intent": "VIEW_ACCOUNTS"},
+    {"text": "खातों की सूची दिखाओ", "language": "hi", "intent": "VIEW_ACCOUNTS"},
+    {"text": "నా బ్యాంక్ ఖాతాలు అన్ని చూపించు", "language": "te", "intent": "VIEW_ACCOUNTS"},
+    {"text": "నా అకౌంట్స్ లిస్ట్ ఇవ్వండి", "language": "te", "intent": "VIEW_ACCOUNTS"},
+
+    {"text": "Show my recent transactions", "language": "en", "intent": "TRANSACTION_HISTORY"},
+    {"text": "What are my latest transfers and payments?", "language": "en", "intent": "TRANSACTION_HISTORY"},
+    {"text": "Transaction history please", "language": "en", "intent": "TRANSACTION_HISTORY"},
+    {"text": "मेरे हालिया लेनदेन दिखाओ", "language": "hi", "intent": "TRANSACTION_HISTORY"},
+    {"text": "लेनदेन का इतिहास दिखाएं", "language": "hi", "intent": "TRANSACTION_HISTORY"},
+    {"text": "నా ఇటీవలి లావాదేవీల చరిత్ర చూపించు", "language": "te", "intent": "TRANSACTION_HISTORY"},
+    {"text": "ట్రాన్సాక్షన్ హిస్టరీ ఇవ్వండి", "language": "te", "intent": "TRANSACTION_HISTORY"},
+
+    {"text": "Transfer 500 rupees to account ACC100000000002", "language": "en", "intent": "TRANSFER_MONEY"},
+    {"text": "Send 1000 INR to John", "language": "en", "intent": "TRANSFER_MONEY"},
+    {"text": "Transfer money to another account", "language": "en", "intent": "TRANSFER_MONEY"},
+    {"text": "खाता ACC100000000002 में 500 रुपये ट्रांसफर करें", "language": "hi", "intent": "TRANSFER_MONEY"},
+    {"text": "पैसे भेजो 1000 रुपये", "language": "hi", "intent": "TRANSFER_MONEY"},
+    {"text": "ACC100000000002 ఖాతాకు 500 రూపాయలు బదిలీ చేయండి", "language": "te", "intent": "TRANSFER_MONEY"},
+    {"text": "1000 రూపాయలు పంపండి", "language": "te", "intent": "TRANSFER_MONEY"},
+
+    {"text": "Deposit 2000 rupees into my account", "language": "en", "intent": "DEPOSIT_MONEY"},
+    {"text": "I want to deposit 500 dollars", "language": "en", "intent": "DEPOSIT_MONEY"},
+    {"text": "मेरे खाते में 2000 रुपये जमा करें", "language": "hi", "intent": "DEPOSIT_MONEY"},
+    {"text": "నా ఖాతాలో 2000 రూపాయలు డిపాజిట్ చేయండి", "language": "te", "intent": "DEPOSIT_MONEY"},
+
+    {"text": "Withdraw 1000 rupees from my account", "language": "en", "intent": "WITHDRAW_MONEY"},
+    {"text": "I need to withdraw 500", "language": "en", "intent": "WITHDRAW_MONEY"},
+    {"text": "मेरे खाते से 1000 रुपये निकालें", "language": "hi", "intent": "WITHDRAW_MONEY"},
+    {"text": "నా ఖాతా నుండి 1000 రూపాయలు విత్ డ్రా చేయండి", "language": "te", "intent": "WITHDRAW_MONEY"},
+
+    {"text": "What is my account number and details?", "language": "en", "intent": "ACCOUNT_INFORMATION"},
+    {"text": "Tell me my profile details", "language": "en", "intent": "ACCOUNT_INFORMATION"},
+    {"text": "मेरी खाता जानकारी बताएं", "language": "hi", "intent": "ACCOUNT_INFORMATION"},
+    {"text": "నా ఖాతా వివరాలు చెప్పండి", "language": "te", "intent": "ACCOUNT_INFORMATION"},
+
+    {"text": "Hello assistant", "language": "en", "intent": "GREETING"},
+    {"text": "Hi there", "language": "en", "intent": "GREETING"},
+    {"text": "Good morning", "language": "en", "intent": "GREETING"},
+    {"text": "नमस्ते", "language": "hi", "intent": "GREETING"},
+    {"text": "హలో నమస్కారం", "language": "te", "intent": "GREETING"},
+
+    {"text": "What can you do?", "language": "en", "intent": "HELP"},
+    {"text": "How can you help me?", "language": "en", "intent": "HELP"},
+    {"text": "Help", "language": "en", "intent": "HELP"},
+    {"text": "आप क्या कर सकते हैं? मदद करें", "language": "hi", "intent": "HELP"},
+    {"text": "మీరు నాకు ఎలా సహాయం చేయగలరు?", "language": "te", "intent": "HELP"}
+  ]
+}

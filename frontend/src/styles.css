@@ -1,0 +1,464 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* ============================================================
+   AI VOICE BANKING - PREMIUM INDIAN FINTECH DESIGN SYSTEM
+   Inspiration: Modern Indian Banking & UPI (PhonePe, Cred, iMobile)
+   Clean, human-designed, accessible, balanced color hierarchy
+   ============================================================ */
+
+:root {
+  /* Brand Core: Indian Banking Deep Navy + PhonePe Royal Purple Accent */
+  --brand-navy: #0b1329;
+  --brand-indigo: #1e1b4b;
+  --brand-purple: #5f259f;
+  --brand-purple-dark: #4a1c7c;
+  --brand-purple-light: #7c3aed;
+  --brand-purple-subtle: rgba(95, 37, 159, 0.08);
+
+  /* Gold & Silver Market Accents */
+  --gold-primary: #d97706;
+  --gold-light: #f59e0b;
+  --gold-amber: #fbbf24;
+  --gold-bg: rgba(245, 158, 11, 0.1);
+  --gold-border: rgba(245, 158, 11, 0.35);
+
+  --silver-primary: #94a3b8;
+  --silver-light: #cbd5e1;
+  --silver-slate: #64748b;
+  --silver-bg: rgba(148, 163, 184, 0.12);
+  --silver-border: rgba(148, 163, 184, 0.35);
+
+  /* Functional Accents */
+  --upi-blue: #0284c7;
+  --upi-cyan: #06b6d4;
+  --accent-emerald: #10b981;
+  --accent-emerald-dark: #059669;
+  --accent-emerald-bg: rgba(16, 185, 129, 0.1);
+  --accent-rose: #ef4444;
+  --accent-rose-bg: rgba(239, 68, 68, 0.1);
+
+  /* Robot Accents */
+  --robot-gunmetal: #1e293b;
+  --robot-cyan: #00f0ff;
+  --robot-crimson: #ef4444;
+
+  /* Dark Theme Surfaces (Default) */
+  --bg-primary: #070b16;
+  --bg-secondary: #0d1527;
+  --bg-surface: #121c33;
+  --bg-card: #15223e;
+  --bg-card-hover: #1b2c4e;
+  --bg-input: #0b1426;
+
+  /* Text & Typography */
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  --text-inverse: #070b16;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-card: rgba(255, 255, 255, 0.12);
+  --border-focus: #7c3aed;
+  --border-glow: rgba(0, 240, 255, 0.3);
+
+  /* Shadows */
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-sm: 0 3px 8px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.4);
+  --shadow-gold: 0 8px 24px rgba(217, 119, 6, 0.22);
+  --shadow-purple: 0 8px 25px rgba(95, 37, 159, 0.25);
+
+  /* Radius */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+}
+
+/* Light Theme Variables */
+[data-theme="light"] {
+  --bg-primary: #f5f7fc;
+  --bg-secondary: #ffffff;
+  --bg-surface: #edf1f8;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8faff;
+  --bg-input: #f1f5f9;
+
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --text-dim: #64748b;
+  --text-inverse: #ffffff;
+
+  --border-subtle: rgba(15, 23, 42, 0.06);
+  --border-card: rgba(15, 23, 42, 0.09);
+  --border-focus: #5f259f;
+  --border-glow: rgba(2, 132, 199, 0.3);
+
+  --shadow-xs: 0 1px 3px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.12);
+  --shadow-gold: 0 8px 24px rgba(217, 119, 6, 0.12);
+  --shadow-purple: 0 8px 25px rgba(95, 37, 159, 0.12);
+}
+
+/* ============================================================
+   GLOBAL RESET & BASE STYLES
+   ============================================================ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  min-height: 100vh;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Tabular numbers for clear financial balances */
+.num-tabular {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-card);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-purple-light);
+}
+
+/* ============================================================
+   CARD ARCHITECTURE & CONTAINERS
+   ============================================================ */
+
+.fintech-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.fintech-card:hover {
+  border-color: var(--border-focus);
+  box-shadow: var(--shadow-md);
+}
+
+.fintech-card-interactive {
+  cursor: pointer;
+}
+.fintech-card-interactive:hover {
+  transform: translateY(-2px);
+}
+
+/* Header Gradient Card */
+.fintech-header-card {
+  background: linear-gradient(135deg, #1e1b4b 0%, #0f172a 60%, #1e293b 100%);
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  border-radius: var(--radius-lg);
+  color: #ffffff;
+  box-shadow: var(--shadow-md);
+}
+
+/* ============================================================
+   BUTTONS & INPUT CONTROLS
+   ============================================================ */
+
+.fintech-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration: none;
+  user-select: none;
+  font-family: inherit;
+}
+
+.fintech-button:active {
+  transform: scale(0.98);
+}
+
+.fintech-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Button Variants */
+.fintech-button-primary {
+  background: linear-gradient(135deg, var(--brand-purple), var(--brand-purple-light));
+  color: #ffffff;
+  box-shadow: var(--shadow-purple);
+}
+.fintech-button-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--brand-purple-light), #9333ea);
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.4);
+}
+
+.fintech-button-gold {
+  background: linear-gradient(135deg, var(--gold-primary), var(--gold-light));
+  color: #ffffff;
+  box-shadow: var(--shadow-gold);
+}
+.fintech-button-gold:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--gold-light), #f59e0b);
+}
+
+.fintech-button-outline {
+  background: transparent;
+  border-color: var(--border-card);
+  color: var(--text-main);
+}
+.fintech-button-outline:hover:not(:disabled) {
+  background: var(--border-subtle);
+  border-color: var(--brand-purple-light);
+}
+
+.fintech-button-danger {
+  background: var(--accent-rose-bg);
+  border-color: rgba(239, 68, 68, 0.35);
+  color: var(--accent-rose);
+}
+.fintech-button-danger:hover:not(:disabled) {
+  background: rgba(239, 68, 68, 0.2);
+}
+
+/* Input Fields */
+.fintech-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  border: 1px solid var(--border-card);
+  color: var(--text-main);
+  font-size: 0.92rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fintech-input:focus {
+  border-color: var(--brand-purple-light);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.2);
+}
+
+.fintech-input::placeholder {
+  color: var(--text-dim);
+}
+
+/* ============================================================
+   STATUS BADGES & INDICATORS
+   ============================================================ */
+
+.fintech-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.fintech-badge-success {
+  background: var(--accent-emerald-bg);
+  color: #10b981;
+  border: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+.fintech-badge-danger {
+  background: var(--accent-rose-bg);
+  color: #ef4444;
+  border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.fintech-badge-gold {
+  background: var(--gold-bg);
+  color: var(--gold-light);
+  border: 1px solid var(--gold-border);
+}
+
+.fintech-badge-silver {
+  background: var(--silver-bg);
+  color: var(--silver-light);
+  border: 1px solid var(--silver-border);
+}
+
+.fintech-badge-info {
+  background: rgba(2, 132, 199, 0.12);
+  color: #38bdf8;
+  border: 1px solid rgba(2, 132, 199, 0.3);
+}
+
+/* ============================================================
+   MODALS & OVERLAYS
+   ============================================================ */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(7, 11, 22, 0.75);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.modal-container {
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: modalSlideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modalSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ============================================================
+   BOTTOM NAVIGATION BAR (PhonePe-Style Mobile UX)
+   ============================================================ */
+
+.mobile-bottom-nav {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 900;
+  background: var(--bg-card);
+  border-top: 1px solid var(--border-card);
+  padding: 0.5rem 0.75rem calc(0.5rem + env(safe-area-inset-bottom, 0px));
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.25);
+  justify-content: space-around;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .mobile-bottom-nav {
+    display: flex;
+  }
+  .desktop-only {
+    display: none !important;
+  }
+}
+
+.mobile-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.35rem 0.65rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.mobile-nav-item.active {
+  color: var(--brand-purple-light);
+  transform: translateY(-2px);
+}
+
+.mobile-nav-item.active::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 20px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--brand-purple-light);
+}
+
+/* ============================================================
+   RESPONSIVE UTILITIES & ANIMATIONS
+   ============================================================ */
+
+@keyframes pulseGlow {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.05); opacity: 1; }
+}
+
+@keyframes waveformAnim {
+  0% { height: 6px; }
+  100% { height: 26px; }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Horizontal card scroll container */
+.horizontal-scroll-container {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}

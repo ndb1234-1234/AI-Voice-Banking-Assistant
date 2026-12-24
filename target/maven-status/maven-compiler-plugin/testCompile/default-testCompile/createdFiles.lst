@@ -1,0 +1,4 @@
+com\aibankingassistant\service\AccountServiceTest.class
+com\aibankingassistant\security\JwtTokenProviderTest.class
+com\aibankingassistant\AiBankingAssistantApplicationTests.class
+com\aibankingassistant\service\TransactionServiceTest.class
